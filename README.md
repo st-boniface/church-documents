@@ -1,6 +1,8 @@
 # Church Documents
 
-A local-first Expo example for discovering, reading, and tracking authoritative Catholic Church documents while keeping source provenance explicit.
+A local-first Expo app for discovering, reading, and tracking authoritative Catholic Church documents while keeping source provenance explicit.
+
+![Church Documents in the browser](docs/preview.jpg)
 
 ## Catalog slice
 
@@ -25,9 +27,10 @@ The first in-app reader source is the English `Rerum Novarum` transcription host
 
 The app owns catalog presentation, local reading state, source download/cache behavior, search, and source handoff. It must not rewrite source text, silently substitute generated prose, or present an unreviewed translation as authoritative. Reader content can be refreshed only by an explicit user action.
 
-## Verify
+## Development
 
 ```sh
 bun install
-bun run verify
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```
